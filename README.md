@@ -1,16 +1,98 @@
-# React + Vite
+# MCP Server — TypeScript
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A hands-on project exploring the **Model Context Protocol (MCP)** using TypeScript. This project demonstrates how to build an MCP server that exposes custom tools for AI applications, including basic utilities and file-system operations.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The server currently provides the following tools:
 
-## React Compiler
+| Tool | Description |
+|---|---|
+| `server` | Basic greeting tool to test MCP communication. |
+| `server1` | Calculator tool that performs mathematical operations. |
+| `server2` | Creates files and writes content into them. |
+| `server3` | Reads the contents of existing files. |
+| `server4` | Lists files available in the project directory. |
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the ESLint configuration
+- **TypeScript** — Main programming language.
+- **Node.js** — Runtime environment.
+- **MCP SDK** — Implements the Model Context Protocol server.
+- **Zod** — Input validation and schema definition.
+- **Node.js File System API** — File creation, reading, and directory management.
+- **Vite + React** — Frontend development environment.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📁 Project Structure
+
+```text
+MCP/
+├── mcp-files/          # Files created by the MCP tools
+├── src/
+│   ├── server.ts       # MCP server implementation
+│   └── ...
+├── package.json
+├── tsconfig.json
+└── README.md
+```
+
+## ⚙️ Getting Started
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/prabuddha34/MCP.git
+cd MCP
+```
+
+### 2. Install dependencies
+
+```bash
+npm install
+```
+
+### 3. Run the project
+
+Use the appropriate development script configured in `package.json`.
+
+```bash
+npm run dev
+```
+
+## 🧪 Testing
+
+The MCP server tools can be tested using **MCP Inspector**.
+
+You can use it to:
+- Connect to the MCP server.
+- Discover registered tools.
+- Provide input arguments.
+- Execute tools and inspect their responses.
+
+## 📚 What I'm Learning
+
+Through this project, I'm exploring:
+
+- How MCP servers and tools work.
+- Registering tools with input schemas.
+- Handling asynchronous operations with `async/await`.
+- Working with the Node.js file system.
+- Connecting applications to AI-compatible tool interfaces.
+
+## 🔮 Future Improvements
+
+- Add better error handling.
+- Implement file deletion and updating.
+- Explore MCP Resources and Prompts.
+- Improve file-system security and validation.
+- Connect the server to an MCP-compatible AI client.
+
+## 👨‍💻 Author
+
+**Prabuddha Pal**
+
+- GitHub: [@prabuddha34](https://github.com/prabuddha34)
+
+---
+
+*Built while learning TypeScript and the Model Context Protocol.*
