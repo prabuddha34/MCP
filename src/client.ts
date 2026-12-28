@@ -37,6 +37,23 @@ async function main() {
 
     console.log(result3);
 
+    //now read the resources from the client
+    const result4 = await client.readResource(
+        {
+            uri:"file:///mcp-files/hylang.txt"
+        }
+    )
+    console.log(result4);
+  ///now go for the prompts
+    const result5 = await client.getPrompt({
+        name: "server71",
+        arguments: {
+            name1: "Prabuddha",
+            name2: "Alex"
+        }
+    });
+
+    console.log(result5);
 
 
     console.log("Connected to MCP Server!");
