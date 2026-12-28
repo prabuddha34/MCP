@@ -302,6 +302,74 @@ server.registerResource(
     }
 
 )
+server.registerPrompt(
+    "SERVER 69",
+    {
+        description: "My first prompt!"
+    },
+    async () => {
+        return {
+            messages: [
+                {
+                    role: "user",
+                    content: {
+                        type: "text",
+                        text: "YAY"
+                    }
+                }
+            ]
+        };
+    }
+);
+//now i will not hard code that shit !
+
+server.registerPrompt(
+    "Server70",
+    {
+        description: "My second prompt!",
+        argsSchema: {
+            name: z.string(),
+        },
+    },
+    async ({ name }) => {
+        return {
+            messages: [
+                {
+                    role: "user",
+                    content: {
+                        type: "text",
+                        text: `The name of the prompter is ${name}`,
+                    },
+                },
+            ],
+        };
+    }
+);
+
+server.registerPrompt(
+    "server71",
+    {
+        description: "My third prompt!",
+        argsSchema: {
+            name1: z.string(),
+            name2: z.string(),
+        },
+
+    },
+    async ({ name1,name2 }) => {
+        return {
+            messages: [
+                {
+                    role: "user",
+                    content: {
+                        type: "text",
+                        text: `The name of the prompter are ${name1} and ${name2} `,
+                    }
+                }
+            ]
+        }
+    }
+)
 //now get the main function!
 async function main(){
     const transport=new StdioServerTransport()
