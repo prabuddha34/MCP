@@ -3,7 +3,7 @@
 A hands-on project exploring the **Model Context Protocol (MCP)** using TypeScript. This project demonstrates how to build an MCP server that exposes custom tools for AI applications, including basic utilities and file-system operations.
 
 ## 🚀 Features
-
+ npx @modelcontextprotocol/inspector npx tsx src/server.ts
 The server currently provides the following tools:
 
 | Tool | Description |
